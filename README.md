@@ -7,4 +7,3 @@ Tools Used: Power BI, Advanced Excel, Data Modeling.
 
 Key Insights: Top-performing categories (Antibiotic at ₹0.49M, Diabetes at ₹0.42M) and monthly revenue trends.
 
-Dashboard Preview: Embed your screenshot using ![Medi-Smart Dashboard](medismart_dashboard_page1.png).
